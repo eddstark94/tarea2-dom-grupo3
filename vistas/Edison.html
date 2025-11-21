@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+
+
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+
+  <title>Edison - Lista dinámica</title>
+
+  <!-- 
+      Importo los estilos del proyecto. 
+      Todos usamos el mismo css para que nuestras vistas se vean parecidas.
+  -->
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+
+<body>
+  <div class="container">
+
+    <header>
+      <h1>Edison — Lista dinámica (Array)</h1>
+
+      <!-- Enlace para regresar al index general -->
+      <a href="../index.html" class="small">← Volver</a>
+    </header>
+
+    <main class="card">
+
+      <!-- Encabezado simple para la sección -->
+      <h2>Productos</h2>
+
+      <!-- Aquí JS va a pintar la lista completa -->
+      <div id="productList"></div>
+
+      <!-- Controles para agregar productos -->
+      <div class="flex" style="margin-top:12px">
+
+        <!-- Campo donde escribo el nuevo producto -->
+        <input id="newProd" placeholder="Nuevo producto..." />
+
+        <!-- Botón que activa la función del JS -->
+        <button id="addProd" class="btn">Agregar</button>
+      </div>
+
+      <!-- Nota explicativa para el profe -->
+      <p class="small" style="margin-top:8px">
+        Cada producto tiene un botón para eliminarlo.  
+        (Esto demuestra manipulación dinámica del DOM usando arrays).
+      </p>
+
+    </main>
+  </div>
+
+  <!-- Script con la lógica de la lista -->
+  <script src="../js/vista3.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Yaneila - Interactividad básica</title>
+
+    <!-- Estilos generales del proyecto (esto lo usamos todos en el grupo) -->
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+
+<body>
+<div class="container">
+
+    <header>
+        <h1>Yaneila — Cambios de color y contador</h1>
+        <!-- Botón para regresar al menú principal -->
+        <a href="../index.html" class="small">← Volver</a>
+    </header>
+
+
+    <main class="card">
+
+        <!-- Un mini resumen de lo que se muestra aquí -->
+        <p class="small">
+            Esta vista prueba tres cosas: 
+            cambiar el color del fondo, contar clics y mostrar un mensaje
+            escrito por el usuario (todo manejado con DOM y eventos).
+        </p>
+
+
+        <div class="grid">
+
+            <!-- *** Cambio de color *** -->
+            <div class="card">
+                <h2>Color de fondo</h2>
+
+                <div class="flex">
+                    <!-- El botón que dispara el cambio -->
+                    <button id="btnColor" class="btn">Cambiar color</button>
+
+                    <!-- Aquí muestro el nombre del color actual -->
+                    <span id="colorName" class="small">
+                        Color actual: blanco
+                    </span>
+                </div>
+            </div>
+
+
+
+            <!-- *** Contador de clics *** -->
+            <div class="card">
+                <h2>Contador</h2>
+
+                <div class="center">
+                    <!-- Cada clic suma 1 (vista1.js se encarga) -->
+                    <button id="btnCount" class="btn">Haz clic</button>
+
+                    <!-- Muestra el número de clics -->
+                    <p id="countDisplay" class="small">Has hecho 0 clics</p>
+                </div>
+            </div>
+
+
+
+            <!-- *** Mensaje dinámico *** -->
+            <div class="card">
+                <h2>Mensaje dinámico</h2>
+
+                <!-- Entrada donde el usuario escribe algo -->
+                <input id="msgInput" placeholder="Escribe un mensaje...">
+
+                <!-- Botón que toma el texto y lo imprime abajo -->
+                <button id="showMsg" class="btn" style="margin-top:8px;">
+                    Mostrar mensaje
+                </button>
+
+                <!-- Espacio para el mensaje final -->
+                <p id="msgOutput" class="small"></p>
+            </div>
+
+        </div>   <!-- fin del grid -->
+
+    </main>
+
+</div> <!-- cierre container -->
+
+
+<!-- Archivo JS de esta vista -->
+<script src="../js/vista1.js"></script>
+
+</body>
+</html>

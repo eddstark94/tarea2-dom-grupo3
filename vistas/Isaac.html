@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+
+  <title>Isaac - Galería</title>
+
+  <!-- 
+      Solo traigo el css general del proyecto. 
+      Isaac quería que todo se vea uniforme con las otras vistas.
+  -->
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+
+<body>
+  <div class="container">
+
+    <header>
+      <h1>Isaac — Galería interactiva</h1>
+
+      <!-- Botón simple para volver al index -->
+      <a href="../index.html" class="small">← Volver</a>
+    </header>
+
+    <main class="card">
+
+      <!-- Usé la grid porque así quedan más ordenadas las tarjetas -->
+      <div class="grid">
+
+        <!-- Vista de la imagen principal -->
+        <div class="card">
+          <h2>Galería</h2>
+
+          <!-- Esta imagen cambia al hacer clic en las miniaturas -->
+          <img id="imgMain" src="../img/prod1.svg" class="img-thumb" alt="principal">
+
+          <!-- Aquí el JS actualiza el nombre del producto -->
+          <p id="imgCaption" class="small">Producto A</p>
+        </div>
+
+        <!-- Miniaturas generadas desde JS -->
+        <div class="card">
+          <h2>Miniaturas</h2>
+
+          <!-- JS va a generar aquí las imágenes pequeñas -->
+          <div id="thumbs" class="card"></div>
+
+          <!-- Sección para marcar favoritos -->
+          <div style="margin-top:8px">
+            <button id="favBtn" class="btn">Marcar favorito</button>
+
+            <!-- Aquí dejo los mensajes tipo "guardado", etc -->
+            <p id="favMsg" class="small"></p>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+  </div>
+
+  <!-- Script donde está toda la lógica del DOM -->
+  <script src="../js/vista4.js"></script>
+
+</body>
+</html>

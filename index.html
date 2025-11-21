@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- 
+    Archivo principal del proyecto grupal.
+    Aquí solo colocamos el menú que dirige a cada vista individual.
+    Cada integrante tuvo que manipular el DOM en su propia página.
+  -->
+  <title>Proyecto DOM - Tienda Virtual (Grupo 3)</title>
+
+  <!-- Estilos globales para mantener el mismo diseño en todas las vistas -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <h1>Tienda Virtual - Proyecto DOM</h1>
+
+      <!-- 
+        Navegación en general.
+        Cada enlace abre la vista individual de cada integrante.
+      -->
+      <nav>
+        <a href="vistas/Yaneila.html">Yaneila</a>
+        <a href="vistas/Luis.html">Luis</a>
+        <a href="vistas/Edison.html">Edison</a>
+        <a href="vistas/Isaac.html">Isaac</a>
+        <a href="vistas/Paul.html">Paul</a>
+      </nav>
+    </header>
+
+    <main class="card">
+
+      <h2>Instrucciones</h2>
+
+      <!-- 
+        explicacion de lo que hicimos.
+      -->
+      <p class="small">
+        Cada vista demuestra manipulación del DOM, eventos (click, change, mouseover)
+        y estructuras de datos como Arrays, Maps o Sets.
+      </p>
+
+      <!--Contenedor en GRID para presentar cada vista-->
+      <div class="grid">
+
+        <!--Vista Yaneila-->
+        <div class="card">
+          <h3>Yaneila — Interactividad básica</h3>
+          <p class="small">Cambio de color, contador y mensaje dinámico.</p>
+          <a class="btn" href="vistas/Yaneila.html">Abrir Yaneila</a>
+        </div>
+
+        <!--Vista Luis-->
+        <div class="card">
+          <h3>Luis — Formulario y validación</h3>
+          <p class="small">Validación de campos antes de enviar el formulario.</p>
+          <a class="btn" href="vistas/Luis.html">Abrir Luis</a>
+        </div>
+
+        <!--Vista Edison-->
+        <div class="card">
+          <h3>Edison — Lista dinámica</h3>
+          <p class="small">Lista generada desde un Array con funciones de agregar y eliminar.</p>
+          <a class="btn" href="vistas/Edison.html">Abrir Edison</a>
+        </div>
+
+        <!--Vista Isaac-->
+        <div class="card">
+          <h3>Isaac — Galería interactiva</h3>
+          <p class="small">Imágenes con eventos mouseover y click.</p>
+          <a class="btn" href="vistas/Isaac.html">Abrir Isaac</a>
+        </div>
+
+        <!--Vista Paul-->
+        <div class="card">
+          <h3>Paul — Map & Set</h3>
+          <p class="small">Uso de Map para productos y Set para categorías seleccionadas.</p>
+          <a class="btn" href="vistas/Paul.html">Abrir Paul</a>
+        </div>
+
+      </div>
+
+      <p class="footer">Proyecto Grupo 3 — Tienda Virtual</p>
+    </main>
+  </div>
+</body>
+</html>
+

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Luis - Formulario</title>
+
+  <!-- 
+      Estilos generales del proyecto.
+      Nota personal: acá solo llamo al CSS del grupo porque todos compartimos la misma plantilla.
+  -->
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+
+<body>
+<div class="container">
+
+  <header>
+    <h1>Luis – Formulario y validación</h1>
+
+    <!-- Enlace para volver al menú principal -->
+    <a href="../index.html" class="small">← Volver</a>
+  </header>
+
+  <main class="card">
+    <!-- 
+        Intenté hacer un formulario simple pero que permita
+        validar varias cosas para mostrar el uso del DOM.
+    -->
+    <form id="regForm" class="card">
+
+      <h2>Registro de usuario</h2>
+
+      <label>Nombre</label>
+      <!-- input obligatorio -->
+      <input id="name" required placeholder="Nombre completo" />
+
+      <label>Correo</label>
+      <!-- validación adicional por JS -->
+      <input id="email" required placeholder="correo@ejemplo.com" />
+
+      <label>Edad</label>
+      <input id="age" type="number" min="10" max="120" placeholder="Edad" />
+
+      <!-- Botones -->
+      <div class="flex" style="margin-top:8px">
+        <button type="submit" class="btn">Enviar</button>
+
+        <!-- 
+            El botón de limpiar lo dejo tipo button,
+            si fuera "reset" no tendría control desde JS.
+        -->
+        <button id="resetBtn" type="button" class="btn" style="background:#6c757d">
+          Limpiar
+        </button>
+      </div>
+
+      <!-- Aquí muestro los mensajes del script -->
+      <p id="formMsg" class="small"></p>
+
+    </form>
+  </main>
+</div>
+
+<!-- script específico de Luis -->
+<script src="../js/vista2.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,119 @@
+/* estilos.css - Estilos generales del proyecto DOM */
+
+:root {
+  --primary: #0d6efd;
+  --muted: #6c757d;
+  --bg: #f8f9fa;
+  --card: #ffffff; }
+
+/* Reseteo básico */
+* {
+  box-sizing: border-box;
+  font-family: Inter, Segoe UI, Arial, Helvetica, sans-serif;}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: #222;}
+
+/* Contenedor central */
+.container {
+  max-width: 980px;
+  margin: 28px auto;
+  padding: 18px;}
+
+/* Encabezado y navegación */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;}
+
+nav a {
+  margin-right: 12px;
+  text-decoration: none;
+  color: var(--primary);
+  font-weight: 600;}
+
+/* Tarjetas */
+.card {
+  background: var(--card);
+  border-radius: 10px;
+  padding: 18px;
+  box-shadow: 0 6px 18px rgba(16, 24, 40, .06);
+  margin-bottom: 18px;}
+
+h1, h2 {
+  margin: .2rem 0 1rem 0;}
+
+/* Botones */
+.btn {
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: var(--primary);
+  color: #fff;
+  cursor: pointer;
+  text-decoration: none; /* corregido */}
+
+/* Texto pequeño */
+.small {
+  font-size: .9rem;
+  color: var(--muted);}
+
+/* Flex y grid */
+.flex {
+  display: flex;
+  gap: 12px;
+  align-items: center;}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;}
+
+/* Formularios */
+input, select, textarea {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  width: 100%;}
+
+/* Ítems de listas dinámicas (Edison) */
+.list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* corregido */
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #eee;
+  margin-bottom: 8px;}
+
+/* Imágenes (Isaac) */
+.img-thumb {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;}
+
+.center {
+  text-align: center;}
+
+/* Pie de página */
+.footer {
+  font-size: .85rem;
+  color: var(--muted);
+  margin-top: 12px;
+  text-align: center;}
+
+.badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: #eee;
+  font-weight: 600;}
+
+/* Efecto hover ampliado (Isaac) */
+.enlarged {
+  transform: scale(1.08);
+  box-shadow: 0 14px 28px rgba(0,0,0,0.18);}
